@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ville nom="Alger">
+    <descriptif>Capitale de l'Algérie, riche en histoire et culture.</descriptif>
+    
+    
+    <sites>
+        <site nom="Kasbah" photo="images/kasbah.jpg" />
+        <site nom="Notre Dame d'Afrique" photo="images/notre_dame.jpg" />
+    </sites>
+    
+    
+    <hotels>
+        <hotel>El Aurassi</hotel>
+        <hotel>Sofitel Alger</hotel>
+    </hotels>
+    
+    
+    <restaurants>
+        <restaurant>Le Titanic</restaurant>
+        <restaurant>Dar El Soltane</restaurant>
+    </restaurants>
+    
+    
+    <gares>
+        <gare>Gare d'Alger</gare>
+    </gares>
+    
+    
+    <aeroports>
+        <aeroport>Houari Boumediene</aeroport>
+    </aeroports>
+</ville>

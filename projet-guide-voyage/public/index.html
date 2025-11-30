@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guide de Voyage — Recherche</title>
+
+  <!-- Google font (ou remplace par Inter local) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <!-- Nav label -->
+      <div class="nav-label card">
+        <strong></strong>
+      </div>
+
+      <!-- Student Information -->
+      <div class="profile card">
+        <h4>Etudiant</h4>
+        <div id="nav-info" class="student-details">
+          <!-- Les informations des étudiants seront chargées dynamiquement -->
+        </div>
+      </div>
+
+      <!-- Add City Link -->
+      <nav class="side-links card">
+        <ul>
+          <li><a class="primary-link" href="formulaire.html">• Ajouter Ville</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-content-wrapper">
+      <!-- Header -->
+      <header id="header" class="banner">
+        <div class="banner-inner">
+          <!-- Image de fond -->
+          <img src="../images/cc.jpg" alt="Background" class="banner-background" onerror="this.style.display='none';">
+          <h1 id="header-title">Guide de Voyage</h1>
+        </div>
+      </header>
+
+      <!-- Section -->
+      <main class="main-area">
+        <!-- Search card -->
+        <section class="card search-card" aria-labelledby="searchTitle">
+          <h2 id="searchTitle" class="section-title">Recherche</h2>
+
+          <form id="searchForm" class="search-grid" onsubmit="return false;">
+            <label>
+              <span class="label">Continent</span>
+              <input id="qContinent" type="text" placeholder="Ex : Afrique">
+            </label>
+
+            <label>
+              <span class="label">Pays</span>
+              <input id="qPays" type="text" placeholder="Ex : Algérie">
+            </label>
+
+            <label>
+              <span class="label">Ville</span>
+              <input id="qVille" type="text" placeholder="Ex : Alger">
+            </label>
+
+            <label>
+              <span class="label">Site</span>
+              <input id="qSite" type="text" placeholder="Ex : Casbah">
+            </label>
+
+            <div class="actions-row">
+              <button id="searchBtn" type="button" class="btn btn-primary">Valider</button>
+              <button id="resetBtn" type="reset" class="btn btn-ghost">Réinitialiser</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Results -->
+        <section class="card results-card" aria-labelledby="resultsTitle">
+          <h2 id="resultsTitle" class="section-title">Résultat de la recherche</h2>
+
+          <ol id="resultsList" class="results-list">
+            <!-- Les résultats seront affichés dynamiquement -->
+          </ol>
+
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

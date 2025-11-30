@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guide de Voyage — Formulaire</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/formulaire.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <!-- Nav label -->
+      <div class="nav-label card">
+        <strong></strong>
+      </div>
+
+      <!-- Student Information -->
+      <div class="profile card">
+        <h4>Etudiant</h4>
+        <div id="nav-info" class="student-details">
+          <!-- Les informations des étudiants seront chargées dynamiquement -->
+        </div>
+      </div>
+
+      <!-- Add City Link -->
+      <nav class="side-links card">
+        <ul>
+          <li><a class="primary-link" href="index.html">🏠 Retour à l'accueil</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-content-wrapper">
+      <!-- Header -->
+      <header id="header" class="banner">
+        <div class="banner-inner">
+          <!-- Image de fond -->
+          <img src="../images/cc.jpg" alt="Background" class="banner-background" onerror="this.style.display='none';">
+          <h1 id="header-title">Guide de Voyage</h1>
+        </div>
+      </header>
+
+      <!-- Section -->
+      <main class="main-area">
+        <section class="card form-card">
+          <h2 class="section-title" id="form-title">Ajouter une nouvelle ville</h2>
+
+        <form id="form-ville" class="form-ville">
+          <!-- Informations de base -->
+          <div class="form-section">
+            <h3>Informations de base</h3>
+            
+            <div class="form-group">
+              <label for="ville" class="required">Ville <span class="required-mark">*</span></label>
+              <input type="text" id="ville" name="ville" required maxlength="100" placeholder="Ex: Alger">
+            </div>
+
+            <div class="form-group">
+              <label for="pays" class="required">Pays <span class="required-mark">*</span></label>
+              <input type="text" id="pays" name="pays" required maxlength="100" placeholder="Ex: Algérie">
+            </div>
+
+            <div class="form-group">
+              <label for="continent" class="required">Continent <span class="required-mark">*</span></label>
+              <input type="text" id="continent" name="continent" required maxlength="100" placeholder="Ex: Afrique">
+            </div>
+
+            <div class="form-group">
+              <label for="descriptif" class="required">Descriptif <span class="required-mark">*</span></label>
+              <textarea id="descriptif" name="descriptif" required rows="4" maxlength="500" placeholder="Brève description de la ville"></textarea>
+            </div>
+          </div>
+
+          <!-- Sites touristiques -->
+          <div class="form-section">
+            <h3>Sites touristiques <span class="required-mark">*</span></h3>
+            <p class="section-note">Au moins un site est requis. Chaque site doit avoir un nom et une photo.</p>
+            
+            <div id="sites-container" class="dynamic-container">
+              <!-- Les sites seront ajoutés dynamiquement -->
+            </div>
+            <button type="button" id="btn-ajouter-site" class="btn-add">+ Ajouter un site</button>
+          </div>
+
+          <!-- Hôtels -->
+          <div class="form-section">
+            <h3>Hôtels</h3>
+            <p class="section-note">Vous pouvez ajouter zéro ou plusieurs hôtels.</p>
+            
+            <div id="hotels-container" class="dynamic-container">
+              <!-- Les hôtels seront ajoutés dynamiquement -->
+            </div>
+            <button type="button" id="btn-ajouter-hotel" class="btn-add">+ Ajouter un hôtel</button>
+          </div>
+
+          <!-- Restaurants -->
+          <div class="form-section">
+            <h3>Restaurants</h3>
+            <p class="section-note">Vous pouvez ajouter zéro ou plusieurs restaurants.</p>
+            
+            <div id="restaurants-container" class="dynamic-container">
+              <!-- Les restaurants seront ajoutés dynamiquement -->
+            </div>
+            <button type="button" id="btn-ajouter-restaurant" class="btn-add">+ Ajouter un restaurant</button>
+          </div>
+
+          <!-- Gares -->
+          <div class="form-section">
+            <h3>Gares</h3>
+            <p class="section-note">Vous pouvez ajouter zéro ou plusieurs gares.</p>
+            
+            <div id="gares-container" class="dynamic-container">
+              <!-- Les gares seront ajoutées dynamiquement -->
+            </div>
+            <button type="button" id="btn-ajouter-gare" class="btn-add">+ Ajouter une gare</button>
+          </div>
+
+          <!-- Aéroports -->
+          <div class="form-section">
+            <h3>Aéroports</h3>
+            <p class="section-note">Vous pouvez ajouter zéro ou plusieurs aéroports.</p>
+            
+            <div id="aeroports-container" class="dynamic-container">
+              <!-- Les aéroports seront ajoutés dynamiquement -->
+            </div>
+            <button type="button" id="btn-ajouter-aeroport" class="btn-add">+ Ajouter un aéroport</button>
+          </div>
+
+          <!-- Boutons d'action -->
+          <div class="form-actions">
+            <button type="submit" id="btn-submit" class="btn btn-primary">Enregistrer</button>
+            <button type="button" id="btn-cancel" class="btn btn-ghost">Annuler</button>
+          </div>
+        </form>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/XMLManager.js"></script>
+  <script src="js/formulaire.js"></script>
+</body>
+</html>
+

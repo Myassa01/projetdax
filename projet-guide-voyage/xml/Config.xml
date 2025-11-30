@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE config SYSTEM "Config.dtd">
+<config>
+    <header>
+        <titre>Guide de Voyage 2025</titre>
+        <image>images/header.jpg</image>
+    </header>
+    
+    
+    <nav>
+        <etudiant>
+            <nom>Benali</nom>
+            <prenom>Sarah</prenom>
+            <specialite>TI</specialite>
+            <section>M2</section>
+            <groupe>1</groupe>
+            <email>sarah.benali@example.com</email>
+        </etudiant>
+        
+        
+        <etudiant>
+            <nom>Ahmed</nom>
+            <prenom>Walid</prenom>
+            <specialite>TI</specialite>
+            <section>M2</section>
+            <groupe>1</groupe>
+            <email>walid.ahmed@example.com</email>
+        </etudiant>
+    </nav>
+</config>

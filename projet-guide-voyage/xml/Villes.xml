@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recherche>
+  <continents>
+    <continent no="1" nom="Afrique"/>
+    <continent no="2" nom="Europe"/>
+  </continents>
+  <pays no="1" nom="Algérie">
+    <villes>
+      <ville nom="Alger">
+        <sites>
+          <site nom="Kasbah" photo="images/kasbah.jpg"/>
+          <site nom="Notre Dame d'Afrique" photo="images/ndafrique.jpg"/>
+        </sites>
+      </ville>
+    </villes>
+  </pays>
+</recherche>

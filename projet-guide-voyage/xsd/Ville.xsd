@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+    Schéma XSD pour les fichiers NomVille.xml (ex: Alger.xml)
+    Définit la structure d'un document XML décrivant une ville complète
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    
+    <!-- Élément racine : ville -->
+    <xs:element name="ville">
+        <xs:complexType>
+            <xs:sequence>
+                <!-- Descriptif : description brève de la ville (obligatoire) -->
+                <xs:element name="descriptif" type="xs:string" />
+                
+                <!-- Sites touristiques : un ou plusieurs sites (obligatoire) -->
+                <xs:element name="sites">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Chaque site doit avoir au moins un site (minOccurs="1") -->
+                            <xs:element name="site" maxOccurs="unbounded" minOccurs="1">
+                                <xs:complexType>
+                                    <!-- Attributs : nom et photo (tous deux obligatoires) -->
+                                    <xs:attribute name="nom" type="xs:string" use="required" />
+                                    <xs:attribute name="photo" type="xs:string" use="required" />
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                
+                <!-- Hôtels : zéro ou plusieurs hôtels (optionnel) -->
+                <xs:element name="hotels" minOccurs="0">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Au moins un hôtel si la balise hotels existe -->
+                            <xs:element name="hotel" type="xs:string" maxOccurs="unbounded" minOccurs="1" />
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                
+                <!-- Restaurants : zéro ou plusieurs restaurants (optionnel) -->
+                <xs:element name="restaurants" minOccurs="0">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Au moins un restaurant si la balise restaurants existe -->
+                            <xs:element name="restaurant" type="xs:string" maxOccurs="unbounded" minOccurs="1" />
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                
+                <!-- Gares : zéro ou plusieurs gares (optionnel) -->
+                <xs:element name="gares" minOccurs="0">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Au moins une gare si la balise gares existe -->
+                            <xs:element name="gare" type="xs:string" maxOccurs="unbounded" minOccurs="1" />
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                
+                <!-- Aéroports : zéro ou plusieurs aéroports (optionnel) -->
+                <xs:element name="aeroports" minOccurs="0">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Au moins un aéroport si la balise aeroports existe -->
+                            <xs:element name="aeroport" type="xs:string" maxOccurs="unbounded" minOccurs="1" />
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            
+            <!-- Attribut nom de la ville (obligatoire) -->
+            <xs:attribute name="nom" type="xs:string" use="required" />
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

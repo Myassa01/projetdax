@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guide de Voyage — Ville</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/ville.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <!-- Nav label -->
+      <div class="nav-label card">
+        <strong></strong>
+      </div>
+
+      <!-- Student Information -->
+      <div class="profile card">
+        <h4>Etudiant</h4>
+        <div id="nav-info" class="student-details">
+          <!-- Les informations des étudiants seront chargées dynamiquement -->
+        </div>
+      </div>
+
+      <!-- Add City Link -->
+      <nav class="side-links card">
+        <ul>
+          <li><a class="primary-link" href="index.html">🏠 Retour à l'accueil</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-content-wrapper">
+      <!-- Header -->
+      <header id="header" class="banner">
+        <div class="banner-inner">
+          <h1 id="header-title">Guide de Voyage</h1>
+        </div>
+      </header>
+
+      <!-- Section -->
+      <main class="main-area" id="ville-content">
+        <div class="loading-message">Chargement des informations de la ville...</div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/ville.js"></script>
+</body>
+</html>
+

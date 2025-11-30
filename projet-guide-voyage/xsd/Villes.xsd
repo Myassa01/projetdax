@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <!-- Schéma XSD pour le fichier Villes.xml -->
+    
+    <!-- Élément racine : recherche -->
+    <xs:element name="recherche">
+        <xs:complexType>
+            <xs:sequence>
+                <!-- Balise continents : contient zéro ou plusieurs continents -->
+                <xs:element name="continents">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="continent" maxOccurs="unbounded" minOccurs="0">
+                                <xs:complexType>
+                                    <!-- Attributs : no (id) et nom -->
+                                    <xs:attribute name="no" type="xs:integer" use="required"/>
+                                    <xs:attribute name="nom" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                
+                <!-- Balise pays : zéro ou plusieurs pays -->
+                <xs:element name="pays" maxOccurs="unbounded" minOccurs="0">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <!-- Chaque pays contient une balise villes -->
+                            <xs:element name="villes">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <!-- Chaque villes contient zéro ou plusieurs ville -->
+                                        <xs:element name="ville" maxOccurs="unbounded" minOccurs="0">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <!-- Chaque ville contient une balise sites -->
+                                                    <xs:element name="sites">
+                                                        <xs:complexType>
+                                                            <xs:sequence>
+                                                                <!-- Sites : un ou plusieurs site -->
+                                                                <xs:element name="site" maxOccurs="unbounded" minOccurs="1">
+                                                                    <xs:complexType>
+                                                                        <!-- Attributs : nom et photo -->
+                                                                        <xs:attribute name="nom" type="xs:string" use="required"/>
+                                                                        <xs:attribute name="photo" type="xs:string" use="required"/>
+                                                                    </xs:complexType>
+                                                                </xs:element>
+                                                            </xs:sequence>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                                <!-- Attribut nom de la ville -->
+                                                <xs:attribute name="nom" type="xs:string" use="required"/>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <!-- Attributs du pays : no (id) et nom -->
+                        <xs:attribute name="no" type="xs:integer" use="required"/>
+                        <xs:attribute name="nom" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
